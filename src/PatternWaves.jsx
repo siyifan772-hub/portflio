@@ -503,6 +503,16 @@ const PatternWaves = ({
     canvas.setAttribute('aria-hidden', 'true');
     container.appendChild(canvas);
 
+    // Browsers cap active WebGL contexts. A reclaimed context renders as a
+    // pale broken-image patch, so hide the canvas and keep the dark backdrop.
+    const hideLostCanvas = () => { canvas.style.visibility = 'hidden'; };
+    const onContextLost = (event) => {
+      event.preventDefault();
+      hideLostCanvas();
+    };
+    canvas.addEventListener('webglcontextlost', onContextLost);
+    if (gl.isContextLost()) hideLostCanvas();
+
     const geometry = new Triangle(gl);
     const blank = new Texture(gl);
     const floatTargets = !!gl.getExtension('EXT_color_buffer_float');
@@ -712,6 +722,10 @@ const PatternWaves = ({
         applyResize();
       }
       if (!alive) return;
+      if (gl.isContextLost()) {
+        hideLostCanvas();
+        return;
+      }
       const s = settingsRef.current;
       const dt = Math.min(0.05, Math.max(1 / 240, (now - last) / 1000));
       last = now;
@@ -886,6 +900,7 @@ const PatternWaves = ({
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('blur', onPointerLeave);
       document.removeEventListener('visibilitychange', onVisibility);
+      canvas.removeEventListener('webglcontextlost', onContextLost);
       wakeRef.current = null;
       if (ripple) {
         dispose(ripple.read);
