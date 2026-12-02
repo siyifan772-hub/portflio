@@ -35,11 +35,11 @@ const PROJECTS = [
     company: '快手',
     year: '2026',
     images: [
-      '/images/projects/huozai-1.jpg',
-      '/images/projects/huozai-2.jpg',
-      '/images/projects/huozai-3.jpg',
+      './images/projects/huozai-1.jpg',
+      './images/projects/huozai-2.jpg',
+      './images/projects/huozai-3.jpg',
     ],
-    gallery: Array.from({ length: 19 }, (_, i) => `/images/projects/huozai-waterfall-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 19 }, (_, i) => `./images/projects/huozai-waterfall-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '打造高质感 IP 皮肤视觉体系，以多巴胺配色与 3D / Q 版形象构建沉浸式暑期活动体验。',
     color: '#55cdf2',
   },
@@ -51,11 +51,11 @@ const PROJECTS = [
     company: '快手',
     year: '2026',
     images: [
-      '/images/projects/intimacy-1.jpg',
-      '/images/projects/intimacy-2.png',
-      '/images/projects/intimacy-3.jpg',
+      './images/projects/intimacy-1.jpg',
+      './images/projects/intimacy-2.png',
+      './images/projects/intimacy-3.jpg',
     ],
-    gallery: Array.from({ length: 12 }, (_, i) => `/images/projects/intimacy-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 12 }, (_, i) => `./images/projects/intimacy-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '从 0 到 1 完成换装类 UI 改版，将游戏少女美学注入主题视觉，拓宽用户审美边界。',
     color: '#fb4f96',
   },
@@ -67,10 +67,10 @@ const PROJECTS = [
     company: '快手',
     year: '2026',
     images: [
-      '/images/projects/autumn-1.jpg',
-      '/images/projects/autumn-2.png',
+      './images/projects/autumn-1.jpg',
+      './images/projects/autumn-2.png',
     ],
-    gallery: Array.from({ length: 5 }, (_, i) => `/images/projects/autumn-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 5 }, (_, i) => `./images/projects/autumn-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '打造松弛治愈的秋日主题视觉体系，串联内容创作与社交分享的完整传播链路。',
     color: '#f0a04b',
   },
@@ -82,10 +82,10 @@ const PROJECTS = [
     company: '京东',
     year: '2025',
     images: [
-      '/images/projects/jd-christmas-1.jpg',
-      '/images/projects/jd-christmas-2.jpg',
+      './images/projects/jd-christmas-1.jpg',
+      './images/projects/jd-christmas-2.jpg',
     ],
-    gallery: Array.from({ length: 10 }, (_, i) => `/images/projects/jd-christmas-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 10 }, (_, i) => `./images/projects/jd-christmas-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '围绕节日氛围与福利信息动线，构建从感知、参与到转化的高效活动视觉链路。',
     color: '#7aa2ff',
   },
@@ -97,10 +97,10 @@ const PROJECTS = [
     company: '京东',
     year: '2026',
     images: [
-      '/images/projects/ai-agent-1.webp',
-      '/images/projects/ai-agent-2.webp',
+      './images/projects/ai-agent-1.webp',
+      './images/projects/ai-agent-2.webp',
     ],
-    gallery: Array.from({ length: 10 }, (_, i) => `/images/projects/ai-agent-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 10 }, (_, i) => `./images/projects/ai-agent-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '聚焦商品生图链路智能化，将重复视觉需求转化为可配置、可复用的生产流程。',
     color: '#8ce0c0',
   },
@@ -112,9 +112,9 @@ const PROJECTS = [
     company: '京东',
     year: '2025',
     images: [
-      '/images/projects/jd-nourish.jpg',
+      './images/projects/jd-nourish.jpg',
     ],
-    gallery: Array.from({ length: 2 }, (_, i) => `/images/projects/jd-nourish-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 2 }, (_, i) => `./images/projects/jd-nourish-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '以温暖治愈的 3D 食品形象构建滋补季主视觉，让健康好物在节日场景中更有温度。',
     color: '#f7c873',
   },
@@ -126,12 +126,12 @@ const PROJECTS = [
     company: '个人项目',
     year: '2025',
     images: [
-      '/images/projects/airbnb-1.jpg',
-      '/images/projects/airbnb-2.jpg',
-      '/images/projects/airbnb-3.jpg',
-      '/images/projects/airbnb-4.jpg',
+      './images/projects/airbnb-1.jpg',
+      './images/projects/airbnb-2.jpg',
+      './images/projects/airbnb-3.jpg',
+      './images/projects/airbnb-4.jpg',
     ],
-    gallery: Array.from({ length: 7 }, (_, i) => `/images/projects/airbnb-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 7 }, (_, i) => `./images/projects/airbnb-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '以清晰的视觉层级与温暖的品牌语言，重塑民宿预订场景下的信息浏览体验。',
     color: '#f2e9dc',
   },
@@ -143,9 +143,9 @@ const PROJECTS = [
     company: '个人项目',
     year: '2025 — 2026',
     images: [
-      '/images/projects/other-design.png',
+      './images/projects/other-design.png',
     ],
-    gallery: Array.from({ length: 6 }, (_, i) => `/images/projects/other-design-full-${String(i + 1).padStart(2, '0')}.webp`),
+    gallery: Array.from({ length: 6 }, (_, i) => `./images/projects/other-design-full-${String(i + 1).padStart(2, '0')}.webp`),
     desc: '零散却用心的视觉练习与商业探索，记录每一次对色彩、角色与叙事的大胆尝试。',
     color: '#b9e77a',
   },
@@ -639,7 +639,7 @@ function About() {
                   front={
                     <div className="flip-front">
                       <div className="flip-front-photo">
-                        <img src="/images/portrait.jpg" alt="司一帆个人照片" />
+                        <img src="./images/portrait.jpg" alt="司一帆个人照片" />
                       </div>
                       <div className="flip-front-caption">
                         <span>SI YIFAN</span>
@@ -654,7 +654,7 @@ function About() {
                         <span>NO.001</span>
                       </div>
                       <div className="flip-back-portrait">
-                        <img src="/images/portrait.jpg" alt="" />
+                        <img src="./images/portrait.jpg" alt="" />
                       </div>
                       <div className="flip-back-name">视觉设计师司一帆</div>
                       <div className="flip-back-role">UI / VISUAL DESIGNER · 27届应届生</div>
